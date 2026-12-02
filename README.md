@@ -21,3 +21,11 @@ A preview of the next version of the page (accessibility and touch fixes,
 2026-10-15) with the demo menu, at `.../Brewpos-Menu/preview/`. The live page
 at the root is unchanged. Delete this folder once the fixes are merged and the
 root page is updated.
+
+## buzzer/
+
+The customer buzzer page (a customer's phone shows their place in line and buzzes when the drink is ready),
+at `.../Brewpos-Menu/buzzer/`. Built from BrewPOS-Local-install-LAN-v1 with `npm run build:buzzer`; copy the
+contents of `dist-buzzer/` here. BrewPOS opens it by default, so nothing needs setting up on the till.
+It holds no menu or shop data: everything it shows is inside the QR code a customer scans. Separate from the menu page
+at the root, which it does not touch. See `docs/CUSTOMER_BUZZER.md` in BrewPOS-Local-install-LAN-v1.
